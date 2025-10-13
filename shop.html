@@ -7,9 +7,45 @@
     <link href="index.css" rel="stylesheet">
 </head>
 <body>
-    <h1>This is a shop</h1>
-    <div id="product">
+    <canvas id="myCanvas" width="300" height="300" style="border:1px solid black"></canvas>
+    <div id="controls">
+        <button></button>
+        <button name="up" class="directionalButtons">Up</button>
+        <button></button>
+        <button name="left" class="directionalButtons">Left</button>
+        <button></button>
+        <button name="right" class="directionalButtons">Right</button>
+        <button></button>
+        <button name="down" class="directionalButtons">Down</button>
+        <button></button>
     </div>
+    
 </body>
-<script src="shop.js" type="text/javascript"></script>
+<script src="shop.js" type="text/javascript">
+    const canvas = document.getElementById("myCanvas");
+const ctx = canvas.getContext("2d");
+
+
+let playerX = 50;
+let playerY = canvas.height / 2;
+const playerWidth = 20;
+const playerHeight = 20;
+const playerSpeed = 5;
+
+let obstacleX = canvas.width;
+let obstacleY = canvas.height / 2;
+const obstacleWidth = 20;
+const obstacleHeight = 20;
+const obstacleSpeed = 20;
+
+drawPlayer();
+
+function drawPlayer(){
+  ctx.fillRect(playerX,playerY,playerWidth,playerHeight);
+};
+
+function movePlayer(direction){
+    console.log(direction);
+}
+</script>
 </html>
